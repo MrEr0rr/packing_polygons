@@ -1,0 +1,31 @@
+# CMake build
+build/
+cmake-build-*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Compiled files
+*.so
+*.dll
+*.dylib
+*.o
+*.a
+*.exe
+
+# IDE
+.idea/
+.vscode/
+
+# Generated visualizations
+comparison_images/
+benchmark_comparisons/
+
+# Temporary files
+.DS_Store
+
+# Generated demo image
+problem_statement_example.png
